@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="todo-app">
+            <h1>Todo List</h1>
+            
+            <!-- Input Section -->
+            <div class="input-section">
+                <div class="input-group">
+                    <input type="text" id="taskInput" placeholder="Add a todo..." maxlength="100">
+                    <input type="date" id="dateInput" placeholder="mm/dd/yyyy">
+                    <button id="addBtn" class="add-btn">+</button>
+                </div>
+            </div>
+
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <div class="filter-left">
+                    <div class="filter-dropdown">
+                        <button id="filterBtn" class="filter-btn">FILTER</button>
+                        <div id="filterOptions" class="filter-options hidden">
+                            <div class="filter-option active" data-filter="all">All Tasks</div>
+                            <div class="filter-option" data-filter="pending">Pending</div>
+                            <div class="filter-option" data-filter="completed">Completed</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="filter-right">
+                    <button id="deleteAllBtn" class="delete-all-btn">DELETE ALL</button>
+                </div>
+            </div>
+
+            <!-- Task List Header -->
+            <div class="task-header">
+                <div class="header-item task-col">TASK</div>
+                <div class="header-item date-col">DUE DATE</div>
+                <div class="header-item status-col">STATUS</div>
+                <div class="header-item actions-col">ACTIONS</div>
+            </div>
+
+            <!-- Task List -->
+            <div class="task-list" id="taskList">
+                <div class="no-tasks" id="noTasks">
+                    No task found
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
